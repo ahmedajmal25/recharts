@@ -115,7 +115,7 @@ export const combineTooltipPayload = (
     const finalNameKey: DataKey<any> | undefined = settings?.nameKey; // ?? tooltipAxis?.nameKey;
     let tooltipPayload: unknown;
     if (
-      tooltipAxisDataKey &&
+      tooltipAxisDataKey != null &&
       Array.isArray(sliced) &&
       /*
        * findEntryInArray won't work for Scatter because Scatter provides an array of arrays
